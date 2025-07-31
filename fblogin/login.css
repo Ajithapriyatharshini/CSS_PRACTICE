@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.inner{
+    height: 100vh;
+    width: 100vw;
+   
+    background-color:#f2f4f7;
+    display: flex;
+
+}
+.inner>.con1{
+    display: flex;
+    flex-basis: 50%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color:#f2f4f7;
+    padding: 50px;
+    padding-left: 80px;
+
+
+}
+/* .con1 > h1{
+    color: #0866ff;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 58px;
+} */
+
+.con1 > .info {
+    width: 70%;
+}
+
+.con1 > .info > img{
+    height: 100px;
+    
+}
+
+.con1 > .info > #pfirst{
+    font-size: 20px;
+    margin-left: 28px;
+}
+.inner>.con2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-basis: 50%;
+    padding: 160px;
+    flex-direction: column;
+}
+/* #pfirst{
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 28px;
+} */
+.login{
+    width: 100%;
+    border: 2px solid black;
+    padding: 50px;
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+    box-shadow: rgb(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(0, 0, 0, 0.1) 0px 8px 16px 0px
+}
+.inner > .con2 > .login > form > input{
+    display: block;
+
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid rgb(184, 184, 184);
+}
+
+.inner > .con2 > .login > form > input {
+    border: 1px solid #0866ff;
+}
+.login > form > #log{
+    width: 100%;
+    padding: 10px;
+    font-size: 20px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background-color:#0866ff;
+    border: none;
+    color: #f2f4f7;
+    font-weight: bold;
+
+    
+}
+
+.login > form > #log:active{
+    background-color:#0960ec;
+   
+}
+.login > form > #create:active{
+    background-color: #319c1c;
+}
+
+
+
+.login > form > #create{
+    font-weight: bold;
+    color: #f2f4f7;
+    font-size: 17px;
+    padding: 10px;
+    background-color: #42b72a;
+    border: none;
+    border-radius: 10px;
+    font-family: Helvetica, Arial, sans-serif;
+}
+#plast{
+    margin-top: 10px;
+    font-size: 19px;
+}
+
+
+hr{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+
+

@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.con{
+    border: 2px solid green;
+    height: 500px;
+    width: 70%;
+
+    display: flex;
+    flex-direction: column-reverse;
+    
+    justify-content: center;
+    align-items: center ;
+   
+    /* !flex direction = row then --> main axis is row */
+    /* ?  */
+}
+.box{
+    height: 75px;
+    width: 75px;
+    border: 2px solid green;
+
+    
+
+    align-content: center;
+    text-align: center;
+    font-weight: bold;
+    font-size: large;
+    color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    /* display: flex; */
+}
+.box#box1{
+    background-color: crimson;
+}
+.box#box2{
+    background-color: chartreuse;
+}
+.box#box3{
+    background-color: blue;
+}
+.box#box4{
+    background-color: darkorange;
+}
+
+.con2{
+    background-color: blueviolet;
+    height: 300px;
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.con2 > .box {
+    background-color: brown;
+}

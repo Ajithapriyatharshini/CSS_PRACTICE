@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color: aquamarine;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    
+}
+nav>.con2>ul{
+    display: flex;
+    list-style: none;
+   
+}
+nav>.con2>ul>li{
+    margin-right: 20px;
+    font-weight: bold;
+    font-size: 18px;
+}
+nav>.con3>button{
+    /* background-color: blue; */
+    padding: 5px;
+    width: 60px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+nav>.con3>button:hover{
+    cursor: pointer;
+}
+nav>.con3>#login{
+    background-color: blue;
+    color: aliceblue;
+    
+}
+span{
+    color: red;
+    font-weight: bold;
+    font-size: 40px;
+}
+nav>.con3>#signup{
+    color: rgb(6, 6, 69);
+}

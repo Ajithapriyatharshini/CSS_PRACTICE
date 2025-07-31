@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+.outer{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(238, 248, 248);
+}
+.inner{
+    background-color: rgba(0, 128, 0, 0.1);
+    width: 400px;
+    padding: 20px 40px;
+    border-radius:15px;
+    box-shadow: 2px 3px  5px;
+}
+.inner >.con1> h1{
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+.inner>.con1>p{
+    font-size: 20px;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+.inner> form >label{
+    display: block;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 5px;
+
+}
+.inner> form >input{
+    display: block;
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid white;
+    
+}
+.inner> form >input:hover{
+    box-shadow: 2px 3px 5px black;
+}
+.inner>form>button{
+    width: 100%;
+    background-color: rgb(36, 36, 255);
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 5px;
+    font-size: 20px;
+    text-transform: capitalize;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.inner>form>button:hover{
+    background-color: rgb(38, 148, 217);
+    cursor: pointer;
+    box-shadow: 2px 3px 5px rgb(57, 52, 52);
+}
+.inner>form>button:active{
+    background-color: rgb(103, 103, 206);
+}
+.inner>.footer{
+    display: flex;
+   
+}
+.inner>.footer>#para1{
+    margin-right: 10px;
+    font-weight: bold;
+    font-size: 16px;
+}
+.inner>.footer>#p2{
+    font-style: italic;
+    color: rgb(62, 153, 199);
+}
+.inner>.footer>#p2:hover{
+    cursor: pointer;
+    color: rgb(22, 22, 193);
+}

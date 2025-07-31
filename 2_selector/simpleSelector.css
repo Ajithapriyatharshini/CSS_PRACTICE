@@ -1,0 +1,44 @@
+/* ! @param  1.Tag Selector --> Better comments */
+
+    h1{
+        color: rgb(255, 255, 255);
+        color: chartreuse;
+    }
+
+/* ! 2.id selector */
+
+
+    #heading1{
+            color: rgb(6, 0, 2);
+    }
+    #heading{
+        color: rgba(230, 230, 230, 0.864);
+    }
+    #section2{
+        background-color: rgb(19, 113, 118);
+    }
+
+
+/*! 3.class Selector */
+
+    .container{
+        background-color: rgb(238, 141, 141);
+     
+    }
+    .container2{
+    background-color: blueviolet;
+    }
+
+/* ! 4. Universal selector */
+
+    *{
+        font-style: italic;
+        /* margin:2px;
+        background-color: black; */
+    }
+
+/* ! 5.Group selector */
+
+    #para1 , h3, h4 {
+        color: rgb(247, 255, 10);
+    }

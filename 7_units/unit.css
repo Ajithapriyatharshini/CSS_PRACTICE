@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cont1{
+   background-color:  rgba(181, 7, 181, 0.1);
+   height: 50vh; 
+   /* !vh --veiw port height */
+   width: 50vw;
+   
+}
+
+.cont2{
+    height: 300px;
+    width: 600px;
+    background-color: yellow;
+    /* display: inline; */
+}
+
+.cont2 > .box {
+    height: 50%;
+    width: 50%;
+    background-color: black;
+}

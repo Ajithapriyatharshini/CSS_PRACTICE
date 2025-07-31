@@ -1,0 +1,217 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Chewy&display=swap');
+
+.outer{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(109, 44, 44);
+   
+}
+.outer>.inner{
+    height: 200px;
+    width: 500px;
+    background-color: rgb(232, 191, 201);
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    
+}
+#image1{
+    position: absolute;
+    top: -200px;
+}
+#image2{
+    position: absolute;
+     bottom: -44px;
+    left: -55px;
+   
+}
+h1{
+    font-family: 'Chewy', cursive;
+    letter-spacing: 8px;
+    animation: Up_Down 2s ease-in alternate infinite;
+    text-shadow: 2px 3px 2px  rgb(70, 54, 54);
+    font-size: 36px;
+    color: rgb(26, 6, 253);
+    
+}
+.n1:hover{
+    color: rgb(221, 44, 44);
+}
+.n2:hover{
+    color: rgb(241, 43, 228);
+}
+.n3:hover{
+    color: rgb(159, 31, 238);
+}
+.n4:hover{
+    color: rgb(0, 119, 255);
+}
+.n5:hover{
+    color: rgb(16, 193, 233);
+}
+.n6:hover{
+    color: rgb(13, 236, 28);
+}
+.n7:hover{
+    color: rgb(223, 216, 15);
+}
+.n8:hover{
+    color: rgb(239, 129, 12);
+}
+
+
+
+.n1{
+    animation-name: n1;
+}
+
+/* ! animation */
+.n2{
+    animation-delay: 0.1s;
+    animation-name: n2;
+}
+.n3{
+    animation-delay: 0.2s;
+    animation-name: n3;
+}
+.n4{
+    animation-delay: 0.3s;
+    animation-name: n4;
+}
+.n5{
+    animation-delay: 0.4s;
+    animation-name: n5;
+}
+.n6{
+    animation-delay: 0.5s;
+    animation-name: n6;
+}
+.n7{
+    animation-delay: 0.6s;
+    animation-name: n7;
+}
+.n8{
+    animation-delay: 0.7s;
+    animation-name: n8;
+}
+
+@keyframes n1 {
+    from{
+        color: rgb(253, 236, 0);
+        transform: translateY(-40px);
+
+    }
+    to{
+        color: rgb(221, 44, 44);
+        transform: translateY(40px);
+    }
+    
+}
+@keyframes n2 {
+    from{
+        transform: translateY(-40px);
+        color: rgb(44, 79, 221);
+
+    }
+    to{
+        color: rgb(241, 43, 228);
+        transform: translateY(40px);
+    }
+    
+}
+@keyframes n3 {
+    from{
+        color: rgb(43, 76, 241);
+        transform: translateY(-40px);
+
+    }
+    to{
+        color: rgb(159, 31, 238);
+        transform: translateY(40px);
+    }
+    
+}
+@keyframes n4 {
+    from{
+        color: rgb(159, 31, 238);
+        transform: translateY(-40px);
+
+    }
+    to{
+        color: rgb(0, 119, 255);
+        transform: translateY(40px);
+    }
+    
+}
+@keyframes n5 {
+    from{
+        color: rgb(17, 255, 0);
+        transform: translateY(-40px);
+
+    }
+    to{
+        color: rgb(16, 193, 233);
+        transform: translateY(40px);
+    }
+    
+}
+@keyframes n6 {
+    from{
+        color: rgb(16, 193, 233);
+        transform: translateY(-40px);
+
+    }
+    to{
+        color: rgb(13, 236, 28);
+        transform: translateY(40px);
+    }
+    
+}
+@keyframes n7 {
+    from{
+        color: rgb(236, 69, 13);
+        transform: translateY(-40px);
+
+    }
+    to{
+        color: rgb(205, 255, 6);
+        transform: translateY(40px);
+    }
+    
+}
+@keyframes n8 {
+    from{
+        color: rgb(45, 214, 7);
+        transform: translateY(-40px);
+
+    }
+    to{
+        color: rgb(243, 12, 12);
+        transform: translateY(40px);
+    }
+    
+}
+
+
+
+
+@keyframes Up_Down {
+    from{
+        transform: translateY(-40px);
+    }
+    to{
+        transform: translateY(40px);
+       
+    }
+    
+}

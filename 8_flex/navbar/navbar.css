@@ -1,0 +1,57 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+nav{
+    padding: 10px;
+    background-color: rgb(78, 255, 196);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+span{
+    color: orangered;
+    font-size: xx-large;
+}
+
+nav >.con2 > ul {
+    display: flex; 
+    list-style: none;
+}
+
+nav >.con2 > ul > li{
+    margin-right: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.con3 > #login{
+    margin-right: 1px;
+    color: aliceblue;
+    background-color: rgb(52, 52, 245);
+}
+
+.con3 > #signup {
+    color: rgb(8, 8, 150);
+}
+
+.con3 > button{
+    width: 65px;
+    padding: 5px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.con3 > #login:hover{
+    background-color: rgb(20, 120, 250);
+}
+.con3 > #signup:active{
+    background-color: bisque;
+}
+.con3 > #login:active{
+    
+}
+

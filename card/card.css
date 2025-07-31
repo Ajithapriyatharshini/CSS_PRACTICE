@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cont1{
+    background-color: black;
+    width: 350px;
+    margin-top: 100px;
+    margin-left: 75px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    
+    
+}
+.cont1 > img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    /* border: 2px solid green; */
+    border-color: rgb(104, 255, 10);
+    border-width: 3px;
+    border-style: solid;
+    
+}
+.cont1 h1{
+    color: white;
+    text-transform:uppercase;
+}
+.cont1 >#para1{
+    color: yellow;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+}
+.cont1 >button{
+    display: block;
+    width: 100%;
+    margin-bottom: 7px;
+    padding: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    border-radius: 10px;
+}
+.cont1>#para2{
+    font-style: italic;
+    color: yellow;
+    margin-bottom: 8px;
+    font-weight: bold;
+}

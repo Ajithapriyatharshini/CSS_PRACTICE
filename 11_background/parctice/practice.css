@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.con{
+    height: 100vh;
+    /* width: 100vw; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-repeat: no-repeat;
+    background-size: cover;
+    gap: 20px;
+    background-attachment: fixed;
+    
+
+}
+#con1{
+    background-image: url("https://i.pinimg.com/736x/cb/07/3c/cb073cf617b380cceec062ee1420c225.jpg");
+}
+#con2{
+    background-image: url("https://thumbs.dreamstime.com/b/ocean-beach-sunrise-colorful-75364306.jpg");
+}
+#con3{
+    background-image: url("https://i.pinimg.com/736x/58/18/e7/5818e7368886a0c76ce9f9207546aea1.jpg");
+}
+#con4{
+    background-image: url("https://i.pinimg.com/736x/98/25/5f/98255f0ddff8f9c3c037ceb8756875d4.jpg");
+}
+.con>h1{
+    color: aliceblue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 3px 2px 3px black;
+    
+
+
+}
+.con>p{
+    color: aliceblue;
+    text-transform: uppercase;
+    text-shadow: 3px 2px 3px black;
+    font-size: 30px;
+}

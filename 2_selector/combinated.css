@@ -1,0 +1,101 @@
+.container1{
+    background-color: rgb(0, 1, 0);
+}
+.container2{
+    background-color: crimson;
+}
+/*!combinated selector*/
+/*!1. descendant selector*/
+.container1 h1{
+    color: rgb(30, 215, 80);
+}
+
+/*!2.direct child selector*/
+.container2 >h1{
+    color: darkgray;
+}
+.section1 > #btn{
+    background-color: dodgerblue;
+} 
+.container1 p{
+    color: darkgreen;
+}
+.container2 p{
+    color: darkgrey;
+}
+/*!pesudo  code element
+/*! 1.hover */
+.section1 >#btn:hover{
+    background-color: dimgrey;
+}
+.container4{
+    height: 200px;
+    width: 250px;
+    background-color: deepskyblue;
+}
+.container4:hover{
+    background-color: darkmagenta;
+}
+/*!2.Active*/
+.section1 >#btn1:active{
+     background-color: chartreuse;
+}
+/*!3.nth child*/
+ul >li:nth-child(2n){
+    color:rgba(27, 162, 58, 0.699)
+    
+}
+ul >li:nth-child(2n+1){
+    color: goldenrod;
+}
+
+ul>li::selection{
+    background-color: black;
+    color: aliceblue;
+}
+/*!pseudo Element selectors*/
+.container5 >p:first-of-type{
+    color: blueviolet;
+}.container5 >p:first-line{
+    color: #e91c8d;
+}
+.container5>p::first-letter{
+    color: hsl(134, 92%, 34%);
+}
+.container5>p::selection{
+    background-color: black;
+    color: bisque;
+}
+
+.container6{
+    background-color: rgb(227, 127, 224);
+    height: 250px;
+    width: 250px;
+}
+.container >h1{
+    color: black;
+}
+
+.container6 >h1::after{
+    content: "!!";
+}
+.container6 >h1::before{
+    content: "##";
+}
+
+.container6 > ol > li::marker{
+    color: red;
+} 
+
+.container6 > ol > li:nth-child(2n)::marker{
+    color: #009616;
+}
+
+form > input[type="email"] {
+    background-color: black;
+}
+
+a[target="_self"]{
+    color: white;
+    background-color: blue;
+}

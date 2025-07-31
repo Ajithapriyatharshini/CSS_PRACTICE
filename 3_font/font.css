@@ -1,0 +1,15 @@
+#heading1{
+    color: red;
+    font-style: italic;
+    
+}
+
+.con1  p{
+    font-size: 21px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}

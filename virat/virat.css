@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.con1 h1{
+      text-align: center;
+      /* text-transform: inherit; */
+      font-style: italic;
+      font-weight: 500px;
+      margin-bottom: 7px;
+}
+.con1{
+    height: 700px;
+    width: 650px;
+    /* margin:0% solid black; */
+    /* border:2px solid rgb(255, 166, 0) ; */
+    background-color:black;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px;
+    color: aliceblue;
+    /* display: flex; */
+    /* flex-direction: column; */
+    /* align-items: center; */
+    /* justify-content: center; */
+    margin-left: 25%;
+   
+
+}
+.con1>button{
+    margin-top: 10px;
+   /* padding: 15px; */
+   /* display: flex; */
+   /* flex-direction: column; */
+   /* border: 2px solid  ; */
+   border-radius: 10px;
+   height: 35px;
+   width: 540px;
+   margin-bottom: 10px;
+   align-items: center;
+   background-color: dimgrey;
+
+}
+.con1 img{
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+}
+.con1 h3{
+    font-weight: 100px;
+    margin-bottom: 4px;
+    color:red;
+    text-decoration: double;
+}
+.con1 h5{
+    font-size: 15px;
+    color: yellow;
+}
+.con1> button:hover{
+    background-color: rgb(255, 250, 250);
+    
+}
+.con1>button:active{
+    background-color: darkslategrey;
+}

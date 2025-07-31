@@ -1,0 +1,58 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:linear-gradient(to left, rgb(50, 45, 91), rgb(166, 159, 186), rgb(42, 42, 80))
+}
+.outer>.inner{
+    height: 500px;
+    width: 600px;
+    border: 2px solid black;
+    background:linear-gradient(to right, rgb(147, 212, 222),rgb(139, 219, 182),rgb(148, 195, 212));
+    position: relative;
+}
+.inner>#box1{
+    height: 50px;
+    width: 50px;
+    background-color: rgb(255, 255, 255);
+    /* position: absolute; */
+}
+.inner>#box2{
+    height: 60px;
+    width: 60px;
+    background-color: chartreuse;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}
+.inner>#box3{
+    height: 70px;
+    width: 70px;
+    background-color: rgb(255, 10, 218);
+    position: absolute;
+    bottom: 0px;
+}
+.inner>#box4{
+    height: 80px;
+    width: 80px;
+    background-color: rgb(255, 0, 0);
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+}
+.inner>#box5{
+    height: 90px;
+    width: 90px;
+    background-color: rgb(246, 255, 0);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-45%, -45%);
+   
+}

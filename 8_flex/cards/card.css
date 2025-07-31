@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    display: flex;
+    height: 100vh;
+    justify-content: space-around;
+    align-items: center;
+    background-color: aqua;
+}
+
+.outer > .card {
+    
+    width: 270px;
+    text-align: center;
+    background-color: beige;
+    padding: 20px 40px;
+    border-radius: 10px;
+}
+
+.outer > .card > span{
+    font-size: 55px;
+
+}
+
+.outer > .card > h1{
+    margin-bottom: 10px;
+}
+.outer > .card > p {
+    margin-bottom: 10px;
+}
+
+.card > button{
+    padding: 8px;
+    width: 100%;
+    border-radius: 20px;
+}
